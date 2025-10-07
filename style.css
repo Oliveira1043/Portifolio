@@ -1,0 +1,28 @@
+nav{ 
+    display:flex;     /*attiva o flexbox*/
+    justify-content:space-around;/*distribui os links com escpaço entre eles*/
+    align-items: center;
+    background-color: #333;
+}
+
+nav a{
+    color:blue;
+    text-decoration:none
+}
+h1{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 5.0em;
+}
+p{
+    text-align: center;
+    font-size: 2.0em;
+    margin-top: 100px;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 40px;
+}
